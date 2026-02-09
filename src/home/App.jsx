@@ -69,7 +69,7 @@ function App() {
     
   </span>
   <span className="text-white color-white">
-   Vez Grid..
+   Next Grid...
   </span>
 </h1>
             
