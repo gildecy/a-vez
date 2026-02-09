@@ -54,7 +54,7 @@ function App() {
         {/* CARD DE ATENDIMENTO ATUAL (A VEZ) */}
         <div className="bg-slate-900/80 backdrop-blur-xl rounded-[2.5rem] border border-slate-800 p-8 shadow-2xl relative overflow-hidden transition-all">
           <div className="absolute top-0 right-0 p-8 opacity-10">
-            <Bike size={140} className="text-indigo-500" />
+            <Bike size={75} className="text-indigo-500" />
           </div>
           
           <div className="relative z-10 text-center">
